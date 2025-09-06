@@ -1,0 +1,16 @@
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;padding:0;background:#f7f7f8;color:#111}
+header{background:#0a84ff;color:#fff;padding:14px 16px}
+h1{margin:0;font-size:18px}
+main{padding:16px;max-width:900px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{background:#fff;border-radius:10px;padding:12px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+.card h3{margin:8px 0 4px;font-size:16px}
+.price{font-weight:600;margin-bottom:8px}
+.actions{display:flex;gap:8px;align-items:center}
+.actions button,.actions a{padding:8px 10px;border-radius:8px;border:none;text-decoration:none;cursor:pointer}
+.actions button{background:#0a84ff;color:#fff}
+.actions a{background:#e6e6ea;color:#111}
+.cart{position:fixed;right:14px;bottom:14px;background:#fff;padding:10px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.12);min-width:200px;text-align:center}
+#sendOrder{background:#0a84ff;color:#fff;border:none;padding:8px 12px;border-radius:8px;margin-top:8px;cursor:pointer}
+
